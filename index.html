@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sitio Web Jama</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4 bg-light">
+  <h1 id="titulo" class="text-primary mb-4">Título original</h1>
+  <button id="boton" class="btn btn-success mb-3">Cambiar Título</button>
+
+  <!-- Contenedor con dos columnas -->
+  <div class="row">
+    <!-- Columna izquierda -->
+    <div class="col-md-6 border p-3">
+      <h2 class="text-secondary">Lista dinámica</h2>
+      <input id="dato" class="form-control mb-2" placeholder="Escribe algo aquí">
+      <button id="agregar" class="btn btn-primary me-2">Agregar a la lista</button>
+      <button id="limpiar" class="btn btn-danger">Limpiar Lista</button>
+      <ul id="lista" class="list-group mt-3"></ul>
+    </div>
+
+    <!-- Columna derecha -->
+    <div class="col-md-6 border p-3">
+      <h2 class="text-secondary">Mini Calculadora</h2>
+      <input id="num1" type="number" class="form-control mb-2" placeholder="Número 1">
+      <input id="num2" type="number" class="form-control mb-2" placeholder="Número 2">
+      <button id="sumar" class="btn btn-warning mb-2">Sumar</button>
+      <p id="resultado" class="fw-bold text-dark">Resultado: </p>
+    </div>
+  </div>
+
+  <!-- Conexión al archivo JS -->
+  <script src="scripts/functions.js"></script>
+</body>
+</html>
